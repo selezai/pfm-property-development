@@ -1,36 +1,132 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PFM Property Development (Pty) Ltd - Website
 
-## Getting Started
+A professional, modern one-page website for PFM Property Development, a 100% black-owned South African property development and construction company established in 1996.
 
-First, run the development server:
+## 🏗️ Project Overview
+
+This website showcases PFM Property Development's comprehensive services, values, and commitment to community empowerment through quality supply and service delivery.
+
+### Company Information
+- **Company Name:** PFM Property Development (Pty) Ltd
+- **Tagline:** "Empowering Communities Through Quality Supply and Service"
+- **Established:** 1996
+- **Status:** 100% Black-Owned & BBBEE Compliant
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 18+ 
+- npm, yarn, pnpm, or bun
+
+### Installation
+
+1. Clone the repository
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📋 Website Sections
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Hero Section** - Company introduction with call-to-action
+2. **About Us** - Company background and mission
+3. **Services** - Comprehensive service offerings
+4. **Vision & Mission** - Company vision and mission statements
+5. **Why Choose PFM** - Key differentiators and benefits
+6. **Portfolio** - Work showcase with image gallery
+7. **Core Values** - Company values and principles
+8. **Contact** - Contact form and information
+9. **Footer** - Quick links and company details
 
-## Learn More
+## 🎨 Design Features
 
-To learn more about Next.js, take a look at the following resources:
+- **Color Scheme:** Light blue/cyan (#7dd3fc) matching company logo
+- **Responsive Design:** Mobile-first approach, fully responsive
+- **Modern UI:** Clean, professional aesthetic with smooth animations
+- **Accessibility:** WCAG compliant design
+- **Performance:** Optimized images and fast loading times
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🛠️ Technology Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Framework:** Next.js 16 with App Router
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Icons:** Lucide React
+- **Animations:** Framer Motion
+- **Fonts:** Geist Sans & Geist Mono
 
-## Deploy on Vercel
+## 📱 Key Features
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- ✅ Sticky navigation with smooth scrolling
+- ✅ WhatsApp floating button for quick contact
+- ✅ Back-to-top button
+- ✅ Image lightbox gallery
+- ✅ Contact form with validation
+- ✅ Responsive mobile menu
+- ✅ Scroll animations
+- ✅ SEO optimized
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📞 Contact Information
+
+- **Phone:** 081 486 4514 / 079 267 6801
+- **Email:** mashelelulama09@gmail.com
+- **Address:** 19 Tafelboom Road, Randpark Ridge, Johannesburg, Gauteng
+
+## 🏢 Services Offered
+
+1. Facilities Maintenance
+2. Project Management
+3. Renovations & Maintenance
+4. Carpentry
+5. Waterproofing & Ceilings
+6. Import & Distribution
+7. Construction
+8. Property Development
+
+## 🎯 Core Values
+
+- **Integrity** - Honest and transparent transactions
+- **Service Excellence** - Highest quality standards
+- **Community Empowerment** - Local labour prioritization
+- **Accountability** - Reliable delivery and communication
+- **Growth & Perseverance** - Continuous learning
+- **Collaboration** - Creating shared opportunities
+
+## 📦 Build & Deploy
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+### Start Production Server
+
+```bash
+npm start
+```
+
+### Deploy
+
+The easiest way to deploy is using [Vercel](https://vercel.com):
+
+```bash
+vercel deploy
+```
+
+## 📄 License
+
+© 2025 PFM Property Development (Pty) Ltd. All rights reserved.
+
+## 🤝 Support
+
+For website support or inquiries, contact the development team or reach out to PFM Property Development directly.
